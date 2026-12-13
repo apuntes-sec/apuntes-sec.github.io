@@ -1,5 +1,3 @@
-markdown
----
 title: Guía de seguridad para cámaras IP y redes domésticas
 date: 2026-12-13 21:15:00 +0100
 categories: [Redes y Hogar, Privacidad]
@@ -127,6 +125,3 @@ Si escaneas tu red desde dentro de tu casa, el router puede devolver resultados 
 2. **Desactiva el UPnP en el router:** Entra en la configuración de tu router (habitualmente en `http://192.168.1.1`) y deshabilita la opción **UPnP** (*Universal Plug and Play*). Esto impide que las cámaras o dispositivos abran puertos hacia internet sin tu consentimiento.
 3. **Revisa las reglas de Port Forwarding y Firewall IPv6:** Asegúrate de que no haya redirecciones de puertos manuales ni reglas de entrada activas en el cortafuegos del router.
 4. **Usa una VPN para ver tus cámaras fuera de casa:** Si necesitas acceder a una cámara IP local desde el exterior y no quieres usar la nube del fabricante, configura un servidor VPN doméstico (como WireGuard) en lugar de abrir puertos directamente hacia la cámara.
-Usa el código con precaución.
-4. Pulsa Commit changes... y confirma.
-Guarda el artículo en _posts, espera a que salga el cartelito azul de Update en la pestaña de tu blog y cuéntame cómo se ve ya publicado con las fotos y el menú en español.
