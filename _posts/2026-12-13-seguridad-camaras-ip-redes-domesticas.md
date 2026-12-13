@@ -7,7 +7,7 @@ image:
   alt: Monitorización de redes y ciberseguridad doméstica
 ---
 
-Muchas personas instalan cámaras de vigilancia en sus hogares pensando que las imágenes solo se ven en su teléfono móvil o que se envían de forma privada a un servidor. Sin embargo, es frecuente descubrir que cualquiera desde otro país puede estar viendo esas grabaciones en directo.
+Muchas personas instalan cámaras de vigilancia en sus hogares pensando que las imágenes solo se ven en su teléfono móvil o que se envían de forma privada a un servidor. Sin embargo, es frecuente descubrir que cualquiera desde otro país puede estar viendo esas grabaciones en directo y usarlas en tu contra o en contra de tu familia.
 
 Esta guía explica por qué ocurre este problema, cómo funcionan las redes actuales con IPv4 e IPv6 y cómo auditar tu conexión desde casa usando herramientas propias, sin depender de páginas web externas.
 
