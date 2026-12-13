@@ -1,3 +1,4 @@
+---
 title: Guía de seguridad para cámaras IP y redes domésticas
 date: 2026-12-13 21:15:00 +0100
 categories: [Redes y Hogar, Privacidad]
@@ -6,6 +7,7 @@ image:
   path: /assets/img/portada-camaras.jpg
   alt: Monitorización de redes y ciberseguridad doméstica
 ---
+
 
 Muchas personas instalan cámaras de vigilancia en sus hogares pensando que las imágenes solo se ven en su teléfono móvil o que se envían de forma privada a un servidor. Sin embargo, es frecuente descubrir que cualquiera desde otro país puede estar viendo esas grabaciones en directo y usarlas en tu contra o en contra de tu familia.
 
