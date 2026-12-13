@@ -1,10 +1,3 @@
-¡Impecable! Ahí están las tres (hogar-privacidad.jpg, portada-camaras.jpg y salon-vigilancia.jpg) listas dentro de assets/img.
-Pulsa ya el botón verde Commit changes de abajo.
-En cuanto se guarden, ya puedes crear tu primer artículo con las tres fotos colocadas en su sitio:
-1. Haz clic arriba a la izquierda en <> Code -> Add file -> Create new file.
-2. Escribe como nombre del archivo:
-_posts/2026-12-13-seguridad-camaras-ip-redes-domesticas.md
-3. Copia y pega este texto completo (ya incluye tu portada arriba y las otras dos imágenes repartidas en el texto):
 markdown
 ---
 title: Guía de seguridad para cámaras IP y redes domésticas
