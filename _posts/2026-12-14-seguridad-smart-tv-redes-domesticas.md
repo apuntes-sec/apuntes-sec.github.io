@@ -1,6 +1,6 @@
 ---
 title: "Seguridad en Smart TV y TV Box: cómo evitar que tu televisor sea la puerta de entrada a tu red"
-date: 2026-12-14 00:15:00 +0100
+date: 2026-12-13 00:15:00 +0100
 categories: [Seguridad Doméstica, Dispositivos IoT]
 tags: [smart tv, android tv, red invitados, privacidad, router, malware, incibe]
 image:
