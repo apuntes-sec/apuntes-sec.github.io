@@ -19,7 +19,7 @@ Ahora toca pasar a la acción. No necesitas ser informático ni tocar configurac
 Para cambiar los ajustes del router tienes que entrar en su página interna de administración (solo funciona si estás conectado al Wi-Fi o por cable dentro de tu propia casa):
 
 1.  **Mira la pegatina de abajo o detrás del router:** Ahí vienen impresos tres datos clave:
-    *   La **dirección web de acceso** (habitualmente `http://192.168.1.1` o `http://192.168.0.1`).
+    *   La **dirección web de acceso** (habitualmente `192.168.1.1` o `192.168.0.1`).
     *   El **usuario** de administrador (suele ser `admin` o `1234`).
     *   La **contraseña de acceso al router** (ojo: no la confundas con la clave del Wi-Fi, aunque en algunos modelos recientes ambas vengan en la misma pegatina).
 2.  Abre un navegador en tu ordenador o móvil (Chrome, Firefox, Edge o Safari), escribe `192.168.1.1` en la barra de direcciones y pulsa **Enter**.
