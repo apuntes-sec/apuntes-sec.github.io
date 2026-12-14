@@ -1,6 +1,6 @@
 ---
-title: "El router de tu casa (Parte 2): cómo entrar y blindarlo en 10 minutos paso a paso"
-date: 2026-12-15 00:15:00 +0100
+title: "El router de tu casa (Parte 2) - cómo entrar y blindarlo en 10 minutos paso a paso"
+date: 2026-12-15 00:05:00 +0100
 categories: [Hogar Conectado, Seguridad en el Router]
 tags: [router, wifi, wpa3, wps, upnp, contraseñas, seguridad hogar]
 image:
