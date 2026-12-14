@@ -51,7 +51,7 @@ El NAT funciona exactamente como la **recepción de un hotel**:
 2. Cuando llega la respuesta desde Internet, el router mira su libreta y se la entrega únicamente a tu portátil.
 3. **El efecto escudo:** Si un desconocido desde Internet intenta enviar datos a tu IP pública sin que nadie de dentro de casa los haya pedido antes, el router mira su libreta, ve que nadie lo esperaba y **bloquea la conexión en la puerta**.
 
-> **Por qué fallan a veces las cosas aunque tengas NAT:** Como vimos en nuestros apuntes sobre [Smart TV](/posts/seguridad-smart-tv-redes-domesticas/) y [cámaras IP](/posts/seguridad-camaras-ip/), el NAT bloquea las entradas desde fuera, pero **deja pasar las conexiones que nacen desde dentro hacia fuera**. Si instalas un programa malicioso en un ordenador o en un TV Box, es ese aparato el que abre la puerta desde dentro.
+> **Por qué fallan a veces las cosas aunque tengas NAT:** Como vimos en nuestros apuntes sobre **Smart TV** y **cámaras IP**, el NAT bloquea las entradas desde fuera, pero **deja pasar las conexiones que nacen desde dentro hacia fuera**. Si instalas un programa malicioso en un ordenador o en un TV Box, es ese aparato el que abre la puerta desde dentro.
 {: .prompt-warning }
 
 ---
