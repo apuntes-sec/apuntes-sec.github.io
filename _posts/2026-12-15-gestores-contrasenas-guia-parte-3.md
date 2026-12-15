@@ -8,7 +8,8 @@ image:
   alt: Memoria USB metálica y llave física sobre un escritorio junto a un ordenador representando la copia de seguridad cifrada
 ---
 
-En las dos entregas anteriores vimos [por qué dejar de repetir claves](/posts/gestores-contrasenas-guia-parte-1/) y [cómo instalar Bitwarden o Proton Pass paso a paso](/posts/gestores-contrasenas-guia-parte-2/) en todos tus dispositivos.
+En las dos entregas anteriores vimos [por qué dejar de repetir claves](/posts/gestores-contrasenas-guia-parte-1/) y cómo instalar Bitwarden o Proton Pass paso a paso en todos tus dispositivos.
+
 
 Para terminar la transición con total seguridad quedan dos pasos igual de importantes: **sacar tus contraseñas antiguas del navegador** (y borrarlas de sus servidores para que ningún virus pueda leerlas) y **crear una copia de seguridad cifrada** para no depender nunca de un único servicio.
 
