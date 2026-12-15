@@ -4,7 +4,7 @@ date: 2026-12-15 00:30:00 +0100
 categories: [Hogar Conectado, Seguridad en el Router]
 tags: [router, wifi, wpa3, wps, upnp, contraseñas, seguridad hogar]
 image:
-  path: /assets/img/portada-router-configuracion.jpg
+  path: /assets/img/router-configuracion.jpg
   alt: Ordenador portátil junto a un router doméstico mostrando ajustes de seguridad activados
 ---
 
