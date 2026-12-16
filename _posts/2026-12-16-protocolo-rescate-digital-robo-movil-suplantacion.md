@@ -48,7 +48,7 @@ La **Central de Información de Riesgos del Banco de España (CIRBE)** es un ser
 ### 2. Inscribirse en el Registro General de Interdicciones de Acceso al Juego (RGIAJ)
 Uno de los fraudes más habituales tras el robo de un DNI es abrir cuentas en casas de apuestas y casinos online para blanquear dinero o aprovechar bonos, dejándote además una deuda fiscal en la declaración de la Renta.
 
-* **Cómo blindarte:** Puedes darte de alta voluntariamente (autoprohibición) en el [Registro General de Interdicciones de Acceso al Juego (RGIAJ)](http://ordenacionjuego.es) gestionado por la Dirección General de Ordenación del Juego (DGOJ).
+* **Cómo blindarte:** Puedes darte de alta voluntariamente (autoprohibición) en el [Registro General de Interdicciones de Acceso al Juego (RGIAJ)](https://ordenacionjuego.es) gestionado por la Dirección General de Ordenación del Juego (DGOJ).
 * **Efecto inmediato:** Si tramitas el alta online con Certificado Digital o Cl@ve en su Sede Electrónica, el bloqueo entra en vigor al instante en todos los operadores legales de juego online de España y se comunica a las Comunidades Autónomas. Si no sueles apostar, estar inscrito es un cortafuegos gratuito contra la suplantación en plataformas de juego.
 
 ### 3. Alertas en ficheros de solvencia (ASNEF/Equifax y Experian) y AEAT
