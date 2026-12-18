@@ -4,7 +4,7 @@ date: 2026-12-18 18:55:00 +0100
 categories: [Laboratorio Técnico, Hardening y Defensa]
 tags: [linux, debian, python, systemd, blueteam, monitorizacion]
 download_file: blueteam_log_alerter.zip
-download_sha256: PEGA_AQUI_TU_HASH_SHA256
+download_sha256: ef933a6178406c868d45efe452aecdfe01e265785e6199f48866a01cc0387c00
 image:
   path: /assets/img/portada-alertas-tempranas-logs-python-debian-13.jpg
   alt: Mini servidor Linux y portátil mostrando telemetría protegidos por un escudo digital azul
@@ -119,7 +119,7 @@ Puedes descargar el script empaquetado listo para desplegar en `/opt/blueteam/`:
 
 <details>
   <summary>Ver suma de verificación SHA-256 del paquete</summary>
-  <pre><code>PEGA_AQUI_TU_HASH_SHA256  blueteam_log_alerter.zip</code></pre>
+  <pre><code>ef933a6178406c868d45efe452aecdfe01e265785e6199f48866a01cc0387c00  blueteam_log_alerter.zip</code></pre>
 </details>
 
 ## 3. Despliegue como servicio persistente de `systemd`
