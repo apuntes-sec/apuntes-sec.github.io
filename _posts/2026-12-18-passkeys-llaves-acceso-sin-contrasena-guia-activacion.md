@@ -61,7 +61,8 @@ Es el miedo más habitual antes de dar el paso, pero las Passkeys modernas está
 * **Sincronización en nube cifrada:** Tanto el Llavero de iCloud (Apple) como el Gestor de Contraseñas de Google o gestores independientes (Bitwarden, KeePassXC, 1Password) sincronizan tus llaves de acceso de forma cifrada entre todos tus dispositivos vinculados.
 * **Acceso cruzado mediante QR:** Si estás frente a un ordenador nuevo y tu Passkey está en tu teléfono móvil, puedes elegir *Usar otro dispositivo*, escanear un código QR en pantalla y autorizar el inicio de sesión por Bluetooth de proximidad.
 
-> Antes de activar Passkeys o eliminar métodos antiguos de acceso, asegúrate de tener a buen recaudo tus métodos de respaldo offline. Puedes apoyarte en nuestra [ficha imprimible de recuperación 2FA](/posts/autenticacion-dos-pasos-2fa-passkeys/) para guardar tus códigos de emergencia fuera de internet.
+> Antes de activar Passkeys o eliminar métodos antiguos de acceso, asegúrate de guardar tus códigos de emergencia y métodos de respaldo fuera de internet (en papel o en un soporte cifrado offline).
 {: .prompt-tip }
+
 
 Si tienes dudas sobre cómo configurar la seguridad de tus cuentas o sospechas que alguien ha intentado acceder a tu correo, recuerda que puedes contactar de forma gratuita y confidencial con la **Línea de Ayuda en Ciberseguridad de INCIBE llamando al 017**.
