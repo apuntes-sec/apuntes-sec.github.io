@@ -3,6 +3,9 @@ title: "¿Nos escucha el micrófono del móvil? Cómo aciertan los anuncios y c�
 date: 2026-12-17 00:25:00 +0100
 categories: [Divulgación y Guías, Privacidad e Identidad]
 tags: [privacidad, rastreo, dns, adguard, nextdns, android, iphone, telemetria]
+download_file: ficha-recuperacion-2fa.zip
+download_sha256: 8718eae805ff9e71c218d37caae596e34fe1afc49dc63baaa89c9bbf29075722
+
 image: /assets/img/portada-movil-escucha-rastreo-dns.jpg
 pin: false
 ---
