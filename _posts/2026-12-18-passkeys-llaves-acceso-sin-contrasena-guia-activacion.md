@@ -35,7 +35,7 @@ Cuando vas a iniciar sesión, el servicio envía un reto matemático que solo tu
 No necesitas cambiar todos tus servicios de golpe. Lo más recomendable es empezar blindando tus tres cuentas raíz (el correo principal y los ecosistemas de tu móvil y ordenador):
 
 ### 1. En tu cuenta de Google (Gmail, YouTube, Drive)
-1. Entra en la gestión de tu cuenta (`https://google.com`) e inicia sesión.
+1. Entra en la gestión de tu cuenta Google e inicia sesión.
 2. En el menú lateral izquierdo, selecciona **Seguridad**.
 3. Dentro del bloque *Cómo inicias sesión en Google*, pulsa en **Llaves de acceso y contraseñas**.
 4. Haz clic en **Crear una llave de acceso** y confirma con la huella, el rostro o el PIN de tu dispositivo.
@@ -49,7 +49,7 @@ En dispositivos Apple con iOS 16, iPadOS 16 o macOS Ventura y versiones posterio
 3. A partir de ese momento, cuando entres en una web o app compatible desde Safari o tu iPhone, el sistema te ofrecerá guardar una Passkey con Face ID o Touch ID sin tener que configurar nada adicional.
 
 ### 3. En tu cuenta de Microsoft (Outlook, OneDrive, Windows)
-1. Accede al panel de tu cuenta (`https://microsoft.com`) con tu usuario.
+1. Accede al panel de tu cuenta Microsoft con tu usuario.
 2. Dirígete a la pestaña **Seguridad** y entra en **Opciones de seguridad avanzadas**.
 3. Pulsa en **Agregar una nueva forma de iniciar sesión o verificar** y elige **Usar un dispositivo Windows, iPhone, iPad o Android (Passkey)**.
 4. Sigue el asistente para registrar el sensor biométrico o PIN de Windows Hello de tu ordenador o escanea el código QR con tu teléfono móvil.
@@ -61,7 +61,7 @@ Es el miedo más habitual antes de dar el paso, pero las Passkeys modernas está
 * **Sincronización en nube cifrada:** Tanto el Llavero de iCloud (Apple) como el Gestor de Contraseñas de Google o gestores independientes (Bitwarden, KeePassXC, 1Password) sincronizan tus llaves de acceso de forma cifrada entre todos tus dispositivos vinculados.
 * **Acceso cruzado mediante QR:** Si estás frente a un ordenador nuevo y tu Passkey está en tu teléfono móvil, puedes elegir *Usar otro dispositivo*, escanear un código QR en pantalla y autorizar el inicio de sesión por Bluetooth de proximidad.
 
-> Antes de activar Passkeys o eliminar métodos antiguos de acceso, asegúrate de tener a buen recaudo tus métodos de respaldo offline. Puedes apoyarte en nuestra [ficha imprimible de recuperación 2FA](/posts/ficha-recuperacion-2fa-offline-imprimible/) para guardar tus códigos de emergencia fuera de internet.
+> Antes de activar Passkeys o eliminar métodos antiguos de acceso, asegúrate de tener a buen recaudo tus métodos de respaldo offline. Puedes apoyarte en nuestra [ficha imprimible de recuperación 2FA](/posts/autenticacion-dos-pasos-2fa-passkeys/) para guardar tus códigos de emergencia fuera de internet.
 {: .prompt-tip }
 
 Si tienes dudas sobre cómo configurar la seguridad de tus cuentas o sospechas que alguien ha intentado acceder a tu correo, recuerda que puedes contactar de forma gratuita y confidencial con la **Línea de Ayuda en Ciberseguridad de INCIBE llamando al 017**.
