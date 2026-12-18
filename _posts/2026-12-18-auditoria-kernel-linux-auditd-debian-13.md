@@ -3,6 +3,8 @@ title: "Auditoría del núcleo en Debian 13 (Parte 2/3): vigilancia de archivos 
 date: 2026-12-18 18:25:00 +0100
 categories: [Laboratorio Técnico, Hardening y Defensa]
 tags: [linux, debian, auditd, forense, hardening, blueteam]
+download_file: 99-blueteam.rules.zip
+download_sha256: c58e706dc8e0e8d0e427f14e20ea81869506de09064777d627f31849864ad44a
 image:
   path: /assets/img/portada-auditoria-kernel-auditd-debian-13.jpg
   alt: Servidor Linux compacto y lupa metálica sobre un escritorio protegidos por un escudo digital azul
