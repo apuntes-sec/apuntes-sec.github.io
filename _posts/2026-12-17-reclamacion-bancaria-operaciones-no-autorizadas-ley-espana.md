@@ -3,6 +3,9 @@ title: "¿Te han vaciado la cuenta? Qué dice la ley en España y modelo oficial
 date: 2026-12-17 00:50:00 +0100
 categories: [Divulgación y Guías, Privacidad e Identidad]
 tags: [banca, estafas, phishing, reclamacion, psd2, banco de espana, privacidad]
+download_file: modelo-reclamacion-sac.zip
+download_sha256: 3d9b8317eca875c0f88c17a10d3d67c51cd33cf30b316a54b0d3c732ec64fd12
+
 image: /assets/img/portada-reclamacion-bancaria-ley-estafa.jpg
 pin: false
 ---
