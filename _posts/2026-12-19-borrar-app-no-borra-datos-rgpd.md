@@ -3,17 +3,7 @@ title: "Borrar una app no borra tus datos (Parte 1): cómo exigir su supresión 
 date: 2026-12-19 21:30:00 +0100
 categories: [Divulgación y Guías, Privacidad e Identidad]
 tags: [privacidad, rgpd, huella-digital, aepd]
----
-title: "Borrar una app no borra tus datos (Parte 1): cómo exigir su supresión bajo el RGPD"
-date: 2026-12-19 21:30:00 +0100
-categories: [Divulgación y Guías, Privacidad e Identidad]
-tags: [privacidad, rgpd, huella-digital, aepd]
 download_file: generador-escritos-rgpd.zip
-image:
-  path: /assets/img/portada-borrar-app-no-borra-datos.jpg
-  alt: Teléfono móvil y documento legal sobre escritorio de madera protegidos por un escudo digital azul
----
-
 image:
   path: /assets/img/portada-borrar-app-no-borra-datos.jpg
   alt: Teléfono móvil y documento legal sobre escritorio de madera protegidos por un escudo digital azul
