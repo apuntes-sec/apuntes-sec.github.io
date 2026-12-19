@@ -76,9 +76,9 @@ Para facilitarte el trámite sin exponer tus datos en páginas web externas, hem
 
 Si en su momento te registraste pulsando el botón *«Iniciar sesión con Google / Apple / Microsoft»*, revoca esa conexión activa para impedir que la aplicación siga leyendo información actualizada de tu perfil:
 
-* **Google:** entra en [Permisos de terceros de tu Cuenta de Google](https://google.com), selecciona la app o tienda y pulsa **Eliminar todas las conexiones**.
-* **Apple:** en tu iPhone o iPad, ve a **Ajustes > [Tu nombre] > Iniciar sesión con Apple** (o desde [https://apple.com](https://apple.com)), elige la aplicación y pulsa **Dejar de usar el ID de Apple**. *(Si usaste «Ocultar mi correo electrónico», desactiva también ese alias en Ajustes > iCloud).*
-* **Microsoft:** accede al panel de [Consentimiento de aplicaciones de Microsoft](https://live.com), localiza el servicio y selecciona **Quitar estos permisos**.
+* **Google:** entra en [Permisos de terceros de tu Cuenta de Google selecciona la app o tienda y pulsa **Eliminar todas las conexiones**.
+* **Apple:** en tu iPhone o iPad, ve a **Ajustes > [Tu nombre] > Iniciar sesión con Apple** , elige la aplicación y pulsa **Dejar de usar el ID de Apple**. *(Si usaste «Ocultar mi correo electrónico», desactiva también ese alias en Ajustes > iCloud).*
+* **Microsoft:** accede al panel de [Consentimiento de aplicaciones de Microsoft, localiza el servicio y selecciona **Quitar estos permisos**.
 
 Si necesitas orientación adicional sobre privacidad o reclamaciones digitales en España, recuerda que tienes a tu disposición la **Línea de Ayuda en Ciberseguridad de INCIBE** llamando al teléfono gratuito **017**.
 
