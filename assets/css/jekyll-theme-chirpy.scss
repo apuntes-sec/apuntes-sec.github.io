@@ -1,0 +1,9 @@
+---
+---
+
+@use 'main';
+
+/* Ocultar el pie de foto (figcaption) bajo las imágenes de portada */
+.preview-img + figcaption {
+  display: none;
+}
