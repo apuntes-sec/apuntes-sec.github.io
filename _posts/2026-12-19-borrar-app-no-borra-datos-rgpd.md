@@ -4,6 +4,7 @@ date: 2026-12-19 21:30:00 +0100
 categories: [Divulgación y Guías, Privacidad e Identidad]
 tags: [privacidad, rgpd, huella-digital, aepd]
 download_file: generador-escritos-rgpd.zip
+download_sha256: 0dd7639f4209e7fc05a43ee67b49b7ac52f0d0ae2010530d17dd999e15fd8fe7
 image:
   path: /assets/img/portada-borrar-app-no-borra-datos.jpg
   alt: Teléfono móvil y documento legal sobre escritorio de madera protegidos por un escudo digital azul
