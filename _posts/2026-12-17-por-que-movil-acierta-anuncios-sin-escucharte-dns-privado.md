@@ -4,7 +4,7 @@ date: 2026-12-17 00:25:00 +0100
 categories: [Divulgación y Guías, Privacidad e Identidad]
 tags: [privacidad, rastreo, dns, adguard, nextdns, android, iphone, telemetria]
 download_file: ficha-recuperacion-2fa.zip
-download_sha256: 8718eae805ff9e71c218d37caae596e34fe1afc49dc63baaa89c9bbf29075722
+download_sha256: 3a9ba1af29808d348b223f1bc0040577983e2440da62196e265c0ad5ca7a39e6
 
 image: /assets/img/portada-movil-escucha-rastreo-dns.jpg
 pin: false
