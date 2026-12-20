@@ -2,6 +2,9 @@
 title: "Protocolo de Rescate Digital (Parte 1): Cómo preparar tu respaldo 2FA antes de perder o reparar el móvil"
 date: 2026-12-16 23:30:00 +0100
 categories: [Divulgación y Guías, Privacidad e Identidad]
+download_file: ficha-recuperacion-2fa.zip
+download_sha256: 3a9ba1af29808d348b223f1bc0040577983e2440da62196e265c0ad5ca7a39e6
+
 tags: [2fa, autenticacion, copias de seguridad, privacidad, emergencias, hardening]
 image: /assets/img/portada-respaldo-frio-ficha-2fa.jpg
 pin: false
