@@ -84,3 +84,23 @@ Para evitar que tengas que subir correos privados o corporativos a páginas web 
 2. Haz doble clic sobre **`analizador-cabeceras-correo-phishing.html`** para abrirlo en tu navegador habitual (funciona sin conexión a Internet).
 3. Pega el texto copiado desde *Mostrar original* y pulsa **Analizar cabeceras** (también incluye un botón de **Cargar ejemplo de Phishing** para ver cómo detecta una suplantación paso a paso).
 4. Si necesitas conservar una evidencia de un intento de fraude para reportarlo a tu empresa o a las autoridades, pulsa **Imprimir / Guardar Informe PDF**.
+
+---
+
+## Verificación de integridad del archivo (`SHA-256`)
+
+Puedes comprobar la integridad del paquete descargado antes de abrirlo ejecutando el siguiente comando en tu terminal:
+
+```bash
+# En Linux / macOS:
+sha256sum analizador-cabeceras-correo-phishing.zip
+
+# En Windows (PowerShell):
+Get-FileHash analizador-cabeceras-correo-phishing.zip -Algorithm SHA256
+```
+
+El resultado debe coincidir exactamente con esta huella digital:
+
+```text
+8fdaaeeb5b34e330fc6286d6770df4d5d9039edd2fbf0af444f00ca1bbe19d07
+```
