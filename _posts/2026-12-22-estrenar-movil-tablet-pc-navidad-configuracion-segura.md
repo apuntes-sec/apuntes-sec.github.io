@@ -8,15 +8,13 @@ download_sha256: d519056aa2b0016a0fc96204b50063dd75ef02819147e7b62c8097d02f9eb60
 image:
   path: /assets/img/portada-asistente-configuracion-dispositivo-nuevo.jpg
   alt: Escudo digital azul sobre un teléfono móvil nuevo, una tableta y un ordenador portátil en un escritorio de madera
----
+  ---
 
 Estrenar un teléfono móvil, una tableta o un ordenador portátil durante las fiestas es uno de los momentos más ilusionantes del año, pero también el instante en el que solemos cometer más descuidos de seguridad por las prisas de pasar fotos, instalar aplicaciones y empezar a usarlo.
 
 Dedicar **quince minutos antes de migrar tus cuentas bancarias o tu correo principal** marca la diferencia entre tener un dispositivo blindado frente a robos y rastreadores o dejar expuestos tus datos desde el primer encendido.
-
-> **Descarga la utilidad interactiva gratuita:** Puedes descargar el paquete `asistente-configuracion-dispositivo-nuevo.zip` desde el bloque de descarga de esta página para abrir en tu navegador (100 % *offline*, sin conexiones externas) un asistente interactivo con listas de verificación separadas para **Android**, **iPhone/iPad** y **ordenadores Windows/macOS**.
+> **Descarga la utilidad interactiva gratuita:** Puedes [descargar asistente-configuracion-dispositivo-nuevo.zip]({{ '/assets/downloads/asistente-configuracion-dispositivo-nuevo.zip' | relative_url }}) directamente desde aquí para abrir en tu navegador (100 % *offline*, sin conexiones externas) un asistente interactivo con listas de verificación separadas para **Android**, **iPhone/iPad** y **ordenadores Windows/macOS**.
 {: .prompt-tip }
-
 ## 1. Antes de iniciar sesión: actualizaciones y bloqueo físico
 
 El primer impulso al sacar un dispositivo de la caja es introducir tu cuenta de Google, Apple o Microsoft y restaurar la copia de seguridad. Sin embargo, los equipos suelen llevar meses almacenados desde su fabricación y llegan sin los últimos parches de seguridad.
