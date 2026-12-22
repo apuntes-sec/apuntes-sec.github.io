@@ -12,7 +12,7 @@ image:
 
 Durante los desplazamientos de Navidad y Año Nuevo es habitual conectarse al Wi-Fi gratuito de hoteles, aeropuertos, estaciones de tren o cafeterías para consultar billetes, reservas o mensajes familiares. Sin embargo, las redes abiertas o compartidas con cientos de viajeros son uno de los entornos favoritos para interceptar tráfico no cifrado, suplantar puntos de acceso o aprovechar descuidos físicos con el equipo.
 
-> **Descarga la utilidad interactiva (100 % *offline*):** Al final de esta guía y en el panel de descarga de esta página tienes disponible el paquete **`checklist-seguridad-viaje-wifi.zip`**, un comprobador local sin conexión para preparar tus dispositivos antes de salir de casa e imprimir una ficha rápida de emergencia.
+> **Descarga la utilidad interactiva (100 % *offline*):** Puedes [descargar checklist-seguridad-viaje-wifi.zip]({{ '/assets/downloads/checklist-seguridad-viaje-wifi.zip' | relative_url }}) directamente desde aquí para abrir en tu navegador un comprobador local sin conexión, preparar tus dispositivos antes de salir de casa e imprimir una ficha rápida de emergencia.
 {: .prompt-tip }
 
 ## 1. Los cuatro riesgos reales de conectarse fuera de casa
