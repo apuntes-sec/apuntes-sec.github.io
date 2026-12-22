@@ -12,7 +12,7 @@ image:
 
 Después de analizar en los dos artículos anteriores cómo las administraciones públicas contienen intrusiones internas y blindan sus redes bajo el Esquema Nacional de Seguridad, queda la pieza que protege directamente a cada usuario y empleado: **la autenticación fuerte resistente al *phishing***.
 
-Hoy sabemos que una contraseña —por larga que sea— no basta, pero **no todos los segundos factores ofrecen la misma seguridad**. Entender por qué los códigos por SMS están desaconsejados y cómo funcionan las **Passkeys**, las llaves físicas **YubiKey**, **Cl@ve Móvil** y el **Certificado Digital** permite盲blindar tus cuentas bancarias y trámites oficiales.
+Hoy sabemos que una contraseña —por larga que sea— no basta, pero **no todos los segundos factores ofrecen la misma seguridad**. Entender por qué los códigos por SMS están desaconsejados y cómo funcionan las **Passkeys**, las llaves físicas **YubiKey**, **Cl@ve Móvil** y el **Certificado Digital** permite blindar tus cuentas bancarias y trámites oficiales.
 
 ---
 
