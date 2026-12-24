@@ -3,10 +3,10 @@ title: "Envenenamiento ARP (MitM) en redes locales: cómo funciona y cómo detec
 date: 2026-12-24 12:00:00 +0100
 categories: [Sistemas y Seguridad, Redes]
 tags: [arp, mitm, red local, sniffing, ens, wireshark]
-pin: false
 image:
   path: /assets/img/portada-detector-arp-mitm.jpg
   alt: Escritorio moderno de madera con portátil mostrando topología de red local y escudo digital azul translúcido
+pin: false
 ---
 
 > **Serie: Seguridad Práctica de Red y Dispositivo (Parte 1 de 3)**  
@@ -17,15 +17,14 @@ image:
 
 ---
 
-## Herramienta: Detector rápido de ARP Spoofing
+## Herramienta offline: Detector rápido de ARP Spoofing
 
-Pega debajo el resultado de ejecutar `arp -a` en tu terminal (Windows, Linux o macOS) para comprobar si dos direcciones IP distintas están compartiendo la misma dirección física (MAC), señal inequívoca de un ataque Man-in-the-Middle activo.
+Descarga esta utilidad ligera en HTML/JavaScript para analizar en local la salida del comando `arp -a` (Windows, Linux o macOS) y comprobar si dos direcciones IP distintas comparten la misma dirección física (MAC), señal inequívoca de un ataque Man-in-the-Middle activo.
 
-{% include detector-arp.html %}
+* **Descarga directa:** [herramienta-detector-arp-jekyll.zip](/assets/downloads/herramienta-detector-arp-jekyll.zip)
+* **Verificación SHA-256:** `0c98089f93df9b5a69939e14163be4f86b2a6668018c2e2f7f03ebba47634e1b`
 
-> **Privacidad 100 % local y verificación de integridad:**  
-> Esta herramienta se ejecuta íntegramente en tu navegador mediante JavaScript. Ninguna dirección IP ni MAC sale de tu equipo.  
-> **SHA-256 (`detector-arp.html`):** `49d76479496fb42705be40a96b348c3c2a44c5439675ef2b3d1f0d1b95f69923`
+> **Privacidad 100 % offline:** La herramienta se ejecuta localmente en tu navegador sin conexión a Internet. Ninguna dirección IP ni MAC sale de tu equipo.
 {: .prompt-tip }
 
 ---
@@ -44,18 +43,17 @@ Un malware ejecutándose dentro de un equipo de la red local realiza una **doble
 2. **De cara al router real:** El malware anuncia: *«Hola, soy la IP del móvil de la víctima (`192.168.1.50`) y mi tarjeta física (MAC) es `CC:CC:CC:CC:CC:CC`»*.
 3. **El puente invisible (*IP Forwarding*):** Al usar su propia dirección MAC en ambos engaños, el equipo infectado recibe todo el tráfico de ida y vuelta, lo inspecciona y lo reenvía al destino real para que la víctima no pierda conexión ni note cortes.
 
-```text
-[ VÍCTIMA (Móvil / PC) ]                [ ROUTER REAL ]
-  IP:  192.168.1.50                       IP:  192.168.1.1
-  MAC: BB:BB:BB:BB:BB:BB                  MAC: AA:AA:AA:AA:AA:AA
-         |                                       ^
-         | 1. Envía paquete a IP 192.168.1.1     | 3. Reenvía paquete
-         |    con destino físico MAC CC:CC:CC    |    hacia MAC AA:AA:AA
-         v                                       |
-         +----------> [ EQUIPO INFECTADO ] ------+
-                        IP:  192.168.1.99
-                        MAC: CC:CC:CC:CC:CC:CC (IP Forwarding activo)
-```
+    [ VÍCTIMA (Móvil / PC) ]                [ ROUTER REAL ]
+      IP:  192.168.1.50                       IP:  192.168.1.1
+      MAC: BB:BB:BB:BB:BB:BB                  MAC: AA:AA:AA:AA:AA:AA
+             |                                       ^
+
+             | 1. Envía paquete a IP 192.168.1.1     | 3. Reenvía paquete
+             |    con destino físico MAC CC:CC:CC    |    hacia MAC AA:AA:AA
+             v                                       |
+             +----------> [ EQUIPO INFECTADO ] ------+
+                            IP:  192.168.1.99
+                            MAC: CC:CC:CC:CC:CC:CC (IP Forwarding activo)
 
 ---
 
@@ -85,21 +83,21 @@ Los puertos cerrados bloquean ataques directos iniciados desde Internet (WAN), p
 
 ---
 
-## Verificación de integridad de la herramienta
+## Verificación de integridad de la descarga
 
-Si deseas descargar o auditar el código fuente de la utilidad incrustada en esta página para ejecutarla de forma aislada, puedes comprobar su huella criptográfica oficial:
+Antes de descomprimir o abrir la herramienta, comprueba que la suma criptográfica coincide con el paquete original:
 
 | Archivo | Algoritmo | Suma de verificación (Hash) |
 | :--- | :--- | :--- |
-| `detector-arp.html` | **SHA-256** | `49d76479496fb42705be40a96b348c3c2a44c5439675ef2b3d1f0d1b95f69923` |
+| `herramienta-detector-arp-jekyll.zip` | **SHA-256** | `0c98089f93df9b5a69939e14163be4f86b2a6668018c2e2f7f03ebba47634e1b` |
 
-```bash
-# Comprobación rápida en Linux / macOS:
-sha256sum detector-arp.html
+Comprobación rápida en Linux / macOS:
 
-# Comprobación rápida en Windows (PowerShell):
-Get-FileHash detector-arp.html -Algorithm SHA256
-```
+    sha256sum herramienta-detector-arp-jekyll.zip
+
+Comprobación rápida en Windows (PowerShell):
+
+    Get-FileHash herramienta-detector-arp-jekyll.zip -Algorithm SHA256
 
 ---
 
