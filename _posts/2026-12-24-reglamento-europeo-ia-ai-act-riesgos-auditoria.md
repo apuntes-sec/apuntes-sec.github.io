@@ -39,7 +39,7 @@ Para los sistemas clasificados como de **alto riesgo**, el artículo 15 del Regl
 * **Defensa frente a *Prompt Injection* y evasión:** Proteger los flujos de entrada y sistemas RAG para que terceros no alteren el comportamiento del sistema mediante instrucciones ocultas (como analizamos en nuestra guía sobre [Prompt Injection y OWASP Top 10 for LLM](/posts/prompt-injection-owasp-top-10-llm-seguridad-ia/)).
 * **Protección contra envenenamiento de datos (*Data Poisoning*):** Garantizar la integridad y procedencia de los conjuntos de entrenamiento y bases de conocimiento.
 * **Trazabilidad y registro de eventos (*Logging*, Art. 12):** Conservar registros automáticos inalterables que permitan reconstruir qué datos entraron, qué versión del modelo intervino y qué persona supervisó el resultado.
-* **Soberanía y aislamiento del entorno:** En tratamientos con datos especialmente sensibles, priorizar arquitecturas controladas o despliegues privados como vimos en nuestra guía de [IA 100 % local y soberana en Linux con Ollama](/posts/ia-local-soberana-linux-ollama-hardening/).
+* **Soberanía y aislamiento del entorno:** En tratamientos con datos especialmente sensibles, priorizar arquitecturas controladas o despliegues privados como vimos en nuestra guía de [IA 100 % local y soberana en Linux con Ollama](/posts/local-soberana-linux-ollama-hardening/).
 
 > Aunque tu sistema de IA sea de riesgo mínimo o limitado bajo el AI Act, si procesa datos de personas físicas sigue sujeto íntegramente al **RGPD** y a las directrices de la **AEPD**.
 {: .prompt-warning }
