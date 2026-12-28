@@ -47,7 +47,8 @@ Antes de interactuar con cualquier mensaje de texto, aplica este filtro rápido:
 * **Revisa la extensión del dominio:** Los organismos públicos españoles operan bajo `.gob.es` o `.es`. Dominios terminados en `.top`, `.xyz`, `.click`, `.info` o acortadores (`bit.ly`, `rb.gy`) son señales inequívocas de fraude.
 * **Activa el filtro antispam de mensajes en tu móvil:** Tanto *Mensajes de Google* en Android como la app *Mensajes* en iOS permiten filtrar remitentes desconocidos y bloquear automáticamente campañas masivas de spam.
 
-Si además quieres proteger tus cuentas frente al robo de contraseñas y códigos de verificación, revisa nuestra guía sobre [gestores de contraseñas y autenticación en dos pasos (2FA)](/posts/gestores-contrasenas-2fa-autenticacion-dos-pasos/), o consulta cómo blindar tu terminal frente a llamadas fraudulentas en [clonación de voz con IA y secuestro de WhatsApp](/posts/estafas-clonacion-voz-ia-secuestro-whatsapp/).
+Si además quieres blindar tu terminal frente a llamadas fraudulentas con clonación de voz y secuestro de cuentas de mensajería, revisa nuestra guía sobre [clonación de voz con IA y secuestro de WhatsApp](/posts/estafas-clonacion-voz-ia-secuestro-whatsapp/).
+
 
 > Si has llegado a introducir los datos de tu tarjeta en una web abierta desde un SMS, no esperes a ver un cargo: apaga la tarjeta desde la app de tu banco al instante y solicita una nueva por fraude.
 {: .prompt-warning }
