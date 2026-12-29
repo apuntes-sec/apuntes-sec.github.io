@@ -59,3 +59,7 @@ Para que cada lector encuentre exactamente el nivel técnico que necesita, el co
 {: .prompt-info }
 
 Aquí no se fabrican ganzúas: se aprende cómo funcionan nuestras puertas digitales para mantenerlas bien cerradas.
+<br>
+
+— **Amador Díaz**  
+*Defensa, criterio y seguridad digital.*
