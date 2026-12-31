@@ -11,6 +11,18 @@ En esta sección se indexan automáticamente todas las utilidades interactivas y
 
 ## Recursos disponibles en el repositorio
 
+<input type="text" id="filtro-herramientas" placeholder="Filtrar herramientas por palabra clave (ej. google, wifi, phishing, debian)..." style="width:100%; padding:10px 14px; margin-bottom:18px; border:1px solid #cbd5e1; border-radius:8px; font-size:0.95rem;">
+<script>
+document.getElementById('filtro-herramientas').addEventListener('input', function(e) {
+  const q = e.target.value.toLowerCase();
+  document.querySelectorAll('ol li').forEach(function(item) {
+    item.style.display = item.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+});
+</script>
+
+
+
 {% assign descargas = site.static_files | where_exp: "file", "file.path contains '/assets/downloads/'" %}
 {% for archivo in descargas %}
 {% unless archivo.name == '.gitkeep' %}
@@ -22,3 +34,4 @@ En esta sección se indexan automáticamente todas las utilidades interactivas y
 
 {% endunless %}
 {% endfor %}
+
