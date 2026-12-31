@@ -74,7 +74,8 @@ Si tu cuenta de Google estaba vinculada a tu banco, tarjetas o identificaciones 
 
 * **Banca y tarjetas:** Llama al teléfono de emergencias de tu banco para bloquear temporalmente la banca online y revisar movimientos recientes.
 * **Organismos públicos:** Comprueba el estado de tus credenciales de **Cl@ve** y notificaciones electrónicas.
-* **Denuncia y asesoramiento:** Acude a una comisaría de la **Policía Nacional** o puesto de la **Guardia Civil** llevando impresa tu Acta de Evidencias y las capturas de los avisos recibidos. Puedes consultar previamente con el teléfono gratuito **017 de INCIBE**. Para más detalles sobre los trámites legales en España, consulta nuestra guía [Protocolo de Rescate Digital (Parte 2): Qué hacer ante el robo del móvil o suplantación de identidad](/posts/protocolo-rescate-digital-robo-movil-suplantacion-espana/).
+* **Denuncia y asesoramiento:** Acude a una comisaría de la **Policía Nacional** o puesto de la **Guardia Civil** llevando impresa tu Acta de Evidencias y las capturas de los avisos recibidos. Puedes consultar previamente con el teléfono gratuito **017 de INCIBE**. Para más detalles sobre cómo custodiar tus claves y preparar tu carpeta física de incidentes, consulta nuestra guía [Protocolo de Rescate Digital (Parte 1): Cómo preparar tu respaldo 2FA](/posts/protocolo-rescate-digital-ficha-recuperacion-2fa/).
+
 
 > Todas las utilidades interactivas publicadas en este blog funcionan **100 % en local en tu navegador (*zero-knowledge*)**, sin dependencias externas, sin telemetría y con verificación criptográfica SHA-256.
 {: .prompt-info }
