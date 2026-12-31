@@ -26,7 +26,7 @@ Abre Gmail en el navegador de tu ordenador (`https://google.com`). En la esquina
 
 Se abrirá la pantalla principal de **Configuración**, que tiene varias pestañas en la parte superior (*General*, *Etiquetas*, *Recibidos*, *Cuentas e importación*, *Filtros y direcciones bloqueadas*, *Reenvío y correo POP/IMAP*...):
 
-![Pantalla principal de Configuración completa de Gmail mostrando las pestañas superiores](/assets/img/gmail-1.png)
+![Pantalla principal de Configuración completa de Gmail mostrando las pestañas superiores](/assets/img/gmail-limpieza-1.png)
 
 No hace falta tocar nada en la pestaña *General*. Vamos a revisar directamente las **tres pestañas críticas de seguridad**.
 
@@ -36,7 +36,7 @@ No hace falta tocar nada en la pestaña *General*. Vamos a revisar directamente 
 
 Haz clic en la cuarta pestaña superior: **Cuentas e importación**, y baja hasta el apartado llamado **Conceder acceso a tu cuenta**:
 
-![Apartado Conceder acceso a tu cuenta dentro de Cuentas e importación en Gmail](/assets/img/gmail-2.png)
+![Apartado Conceder acceso a tu cuenta dentro de Cuentas e importación en Gmail](/assets/img/gmail-limpieza-2.png)
 
 Esta función permite que otro usuario de Gmail abra tu bandeja de entrada, lea tus mensajes y envíe correos en tu nombre sin necesidad de conocer tu contraseña.
 
@@ -49,7 +49,7 @@ Esta función permite que otro usuario de Gmail abra tu bandeja de entrada, lea 
 
 A continuación, haz clic en la quinta pestaña superior: **Filtros y direcciones bloqueadas**:
 
-![Pestaña Filtros y direcciones bloqueadas mostrando el listado de reglas aplicadas a los correos entrantes](/assets/img/gmail-3.png)
+![Pestaña Filtros y direcciones bloqueadas mostrando el listado de reglas aplicadas a los correos entrantes](/assets/img/gmail-limpieza-3.png)
 
 Los atacantes suelen crear un filtro invisible con dos objetivos muy concretos:
 1. **Reenviar en silencio** todos los correos que contengan palabras como *"banco"*, *"factura"*, *"código"* o *"recuperación"* a una dirección externa.
@@ -64,7 +64,7 @@ Los atacantes suelen crear un filtro invisible con dos objetivos muy concretos:
 
 Por último, haz clic en la sexta pestaña superior: **Reenvío y correo POP/IMAP**:
 
-![Pestaña Reenvío y correo POP/IMAP mostrando el estado del reenvío automático y los protocolos de descarga](/assets/img/gmail-4.png)
+![Pestaña Reenvío y correo POP/IMAP mostrando el estado del reenvío automático y los protocolos de descarga](/assets/img/gmail-limpieza-4.png)
 
 Aquí debes revisar tres bloques de arriba abajo:
 
